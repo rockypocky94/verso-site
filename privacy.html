@@ -138,16 +138,16 @@
       <li>in its request logs, with details such as the time and the address of the service called, each time the app contacts our server;</li>
       <li>in its sign-in logs, and in the sign-in record it keeps with your install ID.</li>
     </ul>
-    <p>Supabase keeps these logs for 7 days, the period set by our plan, and then deletes them automatically. The sign-in record is deleted with your install ID.</p>
+    <p>Supabase keeps its request logs and sign-in logs for 7 days, the period set by our plan, and then deletes them automatically. Depending on a setting, a copy of the sign-in logs can also be kept in our database, until you ask us to delete it. The sign-in record is kept with your install ID, until you ask us to delete it.</p>
 
     <h2 id="purchases">Mealsaid Pro purchases</h2>
     <p>Mealsaid Pro is sold by Apple through the App Store. Apple handles payment; we never see your card details, name or Apple ID email.</p>
     <p>The app checks your subscription with Apple on your iPhone. It also sends Apple's signed purchase record to our server, for example after a purchase, restore or renewal, and when Ask Sage needs to confirm that you have Pro.</p>
-    <p>Our server checks Apple's signature and keeps a record of the subscription: Apple's transaction ID for it, the permanent ID Apple gives your Apple ID for its use of Mealsaid, which plan, when it ends or renews, and whether it was refunded or is in a billing retry. That record is linked to your install ID. Apple also sends our server notices when a subscription renews, expires or is refunded, which update the same record. We keep the record for as long as the subscription lasts, plus 1 year.</p>
+    <p>Our server checks Apple's signature and keeps a record of the subscription: Apple's transaction ID for it, the permanent ID Apple gives your Apple ID for its use of Mealsaid, which plan, when it ends or renews, and whether it was refunded or is in a billing retry. That record is linked to your install ID. Apple also sends our server notices when a subscription renews, expires or is refunded, which update the same record. We keep the record until you ask us to delete it.</p>
 
     <h2 id="crashes">Crash and error reports</h2>
     <p>The App Store version of Mealsaid sends crash and error reports to <strong>Sentry</strong>, a crash-reporting service, stored in its United States region. A report contains technical details of the problem (where in the app it happened and the steps the app took just before it), your device model, iOS version and app version, your install ID, and whether the app session ended normally.</p>
-    <p>Reports never contain your meals, food names, nutrition numbers, the words you spoke or typed, or audio. Mealsaid turns off the automatic collection of personal information in Sentry's software, and its settings tell Sentry not to record the IP address your iPhone connects from.</p>
+    <p>Reports never contain your meals, food names, nutrition numbers, the words you spoke or typed, or audio. Mealsaid turns off the automatic collection of personal information in Sentry's software, and we ask Sentry not to record the IP address your iPhone connects from.</p>
 
     <section id="ask-sage" aria-labelledby="ask-sage-title">
       <h2 id="ask-sage-title">Ask Sage</h2>
@@ -195,12 +195,12 @@
         </thead>
         <tbody>
           <tr><th scope="row">Meals, profile and preferences on your iPhone</th><td>Until you delete them or delete the app; a copy in your own iCloud Backup is kept under your iCloud settings</td></tr>
-          <tr><th scope="row">Install ID</th><td>On your iPhone, in the Keychain; on our server, until you ask us to delete it, or 12 months after you last used Mealsaid</td></tr>
+          <tr><th scope="row">Install ID</th><td>On your iPhone, in the Keychain; on our server, until you ask us to delete it</td></tr>
           <tr><th scope="row">The words of each meal, on our server</th><td>Not kept: used to read the meal, and not written to our logs or database</td></tr>
           <tr><th scope="row">Request counters (install ID, hashed IP address)</th><td>30 days</td></tr>
-          <tr><th scope="row">IP addresses in Supabase's request and sign-in logs</th><td>7 days</td></tr>
+          <tr><th scope="row">IP addresses in Supabase's request and sign-in logs</th><td>7 days; any copy of the sign-in logs in our database, until you ask us to delete it</td></tr>
           <tr><th scope="row">IP address in the sign-in record</th><td>Until the install ID is deleted</td></tr>
-          <tr><th scope="row">Subscription record</th><td>For the life of the subscription, plus 1 year</td></tr>
+          <tr><th scope="row">Subscription record</th><td>Until you ask us to delete it</td></tr>
           <tr><th scope="row">Crash and error reports</th><td>Up to 90 days</td></tr>
           <tr><th scope="row">Ask Sage questions and answers</th><td>Not stored on our server; on your iPhone until you clear them or delete the app</td></tr>
         </tbody>
@@ -229,9 +229,9 @@
       <h3 id="delete-data-title">Deleting your data</h3>
       <p>To have the data on our server deleted, email <a href="mailto:support@mealsaid.com">support@mealsaid.com</a>. A “Delete my Mealsaid data” button in Settings is coming in a later version.</p>
       <ul>
-        <li><strong>On our server,</strong> we delete your install ID, its sign-in record and its request counters.</li>
+        <li><strong>On our server,</strong> we delete your install ID, its sign-in record, its request counters, any copy of its sign-in logs in our database and, if you bought Pro, the subscription record.</li>
         <li><strong>On your iPhone,</strong> deleting the app erases your meals, profile, settings and Ask Sage conversations. Meals already written to Apple Health stay there.</li>
-        <li><strong>What remains:</strong> any crash reports already sent, the counters for your scrambled IP address, IP addresses in Supabase's logs and, if you bought Pro, the subscription record, no longer linked to that install ID. Each is kept for the time shown in <a href="#retention">the table above</a>. A copy in your own iCloud Backup also stays until you delete it in your iCloud settings.</li>
+        <li><strong>What remains:</strong> any crash reports already sent, the counters for your scrambled IP address and IP addresses in Supabase's own logs. Each is kept for the time shown in <a href="#retention">the table above</a>. A copy in your own iCloud Backup also stays until you delete it in your iCloud settings.</li>
       </ul>
       <p>Deleting your data doesn't cancel Mealsaid Pro. <a href="support.html#cancel">Cancel it with Apple</a> as well.</p>
     </section>
