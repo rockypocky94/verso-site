@@ -50,7 +50,7 @@
       <details id="free-vs-pro">
         <summary>What's the difference between free and Pro?</summary>
         <div class="answer">
-          <p>Free Mealsaid lets you log up to 3 meals a day. Mealsaid Pro raises that to 25 meals a day and adds <a href="privacy.html#ask-sage">Ask Sage</a>, which answers questions about the meals you've logged. The paywall in the app shows the current prices and whether a free trial is available to you.</p>
+          <p>Free Mealsaid lets you log up to 3 meals a day. Mealsaid Pro raises that to 25 meals a day and adds <a href="#backup">backup</a> and <a href="privacy.html#ask-sage">Ask Sage</a>, which answers questions about the meals you've logged. The paywall in the app shows the current prices and whether a free trial is available to you.</p>
         </div>
       </details>
 
@@ -74,18 +74,26 @@
       <details id="new-device">
         <summary>I got a new iPhone. Will my meals come with me?</summary>
         <div class="answer">
-          <!-- Pro backup is not in this version. When it ships, restore the approved answer from this file at commit 35f00e8 ("Yes, in either of these ways", with the "Mealsaid Pro backup" item). -->
-          <p>Yes, with your iPhone's own backup, free or Pro. Your meals and profile are included in iCloud Backup, if it's on for your old iPhone. Set up the new iPhone from that backup and they come with it. Meals logged after the last backup won't be in it.</p>
-          <p>If you set up the new iPhone without that backup, or delete and reinstall Mealsaid, Mealsaid starts with an empty log. Meals you sent to Apple Health aren't copied back into Mealsaid.</p>
+          <p>Yes, in either of these ways:</p>
+          <ul>
+            <li><strong>Your iPhone's own backup, free or Pro.</strong> Your meals and profile are included in iCloud Backup, if it's on for your old iPhone. Set up the new iPhone from that backup and they come with it. Meals logged after the last backup won't be in it.</li>
+            <li><strong>Mealsaid Pro backup.</strong> If you turned on <a href="#backup">Pro backup</a> on your old iPhone, sign in to the App Store on the new one with the Apple ID that bought Pro and open Mealsaid. It offers to restore your meals and goals.</li>
+          </ul>
+          <p>If you set up the new iPhone without either backup, or delete and reinstall Mealsaid without Pro backup, Mealsaid starts with an empty log. Meals you sent to Apple Health aren't copied back into Mealsaid.</p>
           <p>Your Mealsaid Pro subscription does move with you: use <a href="#restore">Restore Purchases</a> on the new iPhone.</p>
         </div>
       </details>
 
-      <!-- Pro backup is not in this version. The approved answers "How does Pro backup work?", "What happens to my Pro backup if Pro ends?" and "How do I delete my Pro backup?" are in this file at commit 35f00e8; put them back here when backup ships. -->
       <details id="backup">
-        <summary>Is there a Mealsaid backup?</summary>
+        <summary>How does Pro backup work?</summary>
         <div class="answer">
-          <p>Not yet. A backup for Mealsaid Pro, to restore your meals on another iPhone, is coming in a later version. Until then, your iPhone's own iCloud Backup includes your meals and profile: see <a href="#new-device">moving to a new iPhone</a>.</p>
+          <ul>
+            <li><strong>Turning it on.</strong> Backup is part of Mealsaid Pro. After you buy Pro, Mealsaid asks whether to back up your meals, and you can also turn it on in <strong>Settings › Backup</strong>. Nothing is uploaded until you turn it on.</li>
+            <li><strong>What it includes.</strong> Your meals, your goals and your whole profile, including weight, age, sex and height. Ask Sage conversations aren't included.</li>
+            <li><strong>No sign-in.</strong> The backup belongs to the Apple ID that pays for Pro. On another iPhone signed in to the App Store with that Apple ID, Mealsaid offers to restore your meals.</li>
+            <li><strong>Deleting it.</strong> Tap <strong>Delete backup</strong> in <strong>Settings › Backup</strong>. This deletes the backup for every device; meals on your devices stay. It doesn't cancel Mealsaid Pro.</li>
+          </ul>
+          <p>If Pro ends, the backup is kept for a limited time and then deleted. The <a href="privacy.html#backup">privacy policy</a> has the details.</p>
         </div>
       </details>
     </div>
@@ -102,10 +110,14 @@
       <details id="delete-all">
         <summary>How do I delete all my data?</summary>
         <div class="answer">
-          <!-- The "Delete my Mealsaid data" button is not in this version. Its approved answer is in this file at commit 35f00e8; put it back here when the button ships. -->
-          <p>Email <a href="mailto:support@mealsaid.com">support@mealsaid.com</a> and ask us to delete your data. We'll delete what our server holds for your install, such as its anonymous install ID and its request counters. Because Mealsaid has no accounts, we may ask you for details that help us find your install. A <strong>Delete my Mealsaid data</strong> button in Settings is coming in a later version.</p>
-          <p>To remove your meals, profile and settings from your iPhone, delete the app. Your own iCloud Backup may still hold a copy; you can delete that in your iPhone's iCloud settings. Meals Mealsaid wrote to Apple Health stay there; delete them in the Health app if you want them gone too.</p>
-          <p>Deleting the app doesn't delete the data on our server. The <a href="privacy.html#retention">privacy policy</a> lists what we keep and for how long.</p>
+          <p>In Mealsaid, go to <strong>Settings › Privacy</strong> and tap <strong>Delete my Mealsaid data</strong>. It works on free Mealsaid and Pro, and needs an internet connection. It:</p>
+          <ul>
+            <li>erases your meals, profile, settings and Ask Sage conversations from that device, so Mealsaid starts again like a new install;</li>
+            <li>deletes that device's anonymous install ID and its request counters from our server;</li>
+            <li>deletes your backup too, for every device, but only if you choose <strong>Also delete my backup</strong>. If you don't, the backup stays and you can restore it later.</li>
+          </ul>
+          <p>This can't be undone. Meals that aren't in a backup are lost. Your own iCloud Backup may still hold a copy; you can delete that in your iPhone's iCloud settings. Meals Mealsaid wrote to Apple Health stay there; delete them in the Health app if you want them gone too.</p>
+          <p>Deleting the app removes your meals, profile and settings from that device, but not the data on our server. The <a href="privacy.html#retention">privacy policy</a> lists what we keep and for how long. If you can't use the button, email <a href="mailto:support@mealsaid.com">support@mealsaid.com</a>.</p>
           <p>Deleting data doesn't cancel Mealsaid Pro. <a href="#cancel">Cancel it with Apple</a> as well.</p>
         </div>
       </details>
@@ -113,7 +125,7 @@
       <details id="what-sent">
         <summary>What does Mealsaid send off my iPhone?</summary>
         <div class="answer">
-          <p>To work out a meal's nutrition, Mealsaid sends the words you said or typed for that meal to our server, which uses OpenAI to read them. Your recordings never leave your iPhone. We don't receive your profile. We receive a summary of your saved meals only when you use <a href="privacy.html#ask-sage">Ask Sage</a>, to write its answer, and we don't keep it. If you use iCloud Backup, Apple keeps a copy in your own iCloud account. The <a href="privacy.html">privacy policy</a> has the full list.</p>
+          <p>To work out a meal's nutrition, Mealsaid sends the words you said or typed for that meal to our server, which uses OpenAI to read them. Your recordings never leave your iPhone. We don't receive your saved meals or profile unless you turn on <a href="#backup">Pro backup</a>, except that when you use <a href="privacy.html#ask-sage">Ask Sage</a> we receive a summary of your meals to write its answer, and we don't keep it. If you use iCloud Backup, Apple keeps a copy in your own iCloud account. The <a href="privacy.html">privacy policy</a> has the full list.</p>
         </div>
       </details>
     </div>

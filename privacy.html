@@ -29,9 +29,9 @@
 
   <main id="main">
     <h1>Privacy policy</h1>
-    <p class="meta">Effective December 22, 2026. Mealsaid is made by DongWook Seo, an individual developer (“we”, “us”).</p>
+    <p class="meta">Effective December 23, 2026. Mealsaid is made by DongWook Seo, an individual developer (“we”, “us”).</p>
 
-    <p class="lede">Mealsaid keeps your meal log on your iPhone. To turn what you say into nutrition numbers, it sends the words of each meal to our server, which asks OpenAI to read them. If you have Mealsaid Pro and use Ask Sage, your questions and a summary of your meals are sent the same way to write the answers. Mealsaid has no accounts, no email sign-up, no ads and no tracking.</p>
+    <p class="lede">Mealsaid keeps your meal log on your iPhone. To turn what you say into nutrition numbers, it sends the words of each meal to our server, which asks OpenAI to read them. If you have Mealsaid Pro and use Ask Sage, your questions and a summary of your meals are sent the same way to write the answers. With Pro you can also choose to back up your meals and profile to our server. Mealsaid has no accounts, no email sign-up, no ads and no tracking.</p>
 
     <nav class="toc" aria-labelledby="toc-title">
       <h2 id="toc-title">On this page</h2>
@@ -44,7 +44,7 @@
         <li><a href="#purchases">Mealsaid Pro purchases</a></li>
         <li><a href="#crashes">Crash and error reports</a></li>
         <li><a href="#ask-sage">Ask Sage</a></li>
-        <li><a href="#backup">Backup (coming later)</a></li>
+        <li><a href="#backup">Pro backup</a></li>
         <li><a href="#companies">Companies that process data</a></li>
         <li><a href="#retention">How long data is kept</a></li>
         <li><a href="#not-do">What we don't do</a></li>
@@ -59,7 +59,7 @@
     <ul class="data-map">
       <li class="home">
         <h3>Your iPhone</h3>
-        <p class="where">Not stored on our server</p>
+        <p class="where">Not stored on our server unless you turn on Pro backup</p>
         <ul>
           <li>Your meals and their nutrition</li>
           <li>Your goal, body stats and calorie target</li>
@@ -76,6 +76,7 @@
           <li>Your IP address, in Supabase's sign-in and request records</li>
           <li>Your Ask Sage questions and a summary of your meals, to write the answer (not kept)</li>
           <li>Your subscription status, if you buy Pro</li>
+          <li>Your backup, if you have Pro and turn it on</li>
         </ul>
       </li>
       <li>
@@ -91,7 +92,7 @@
     <p class="muted">Each item is explained below.</p>
 
     <h2 id="on-iphone">What stays on your iPhone</h2>
-    <p>Mealsaid stores these in a database on your iPhone. They are not sent to our server, except as described under <a href="#parsing">logging a meal</a> and <a href="#ask-sage">Ask Sage</a>.</p>
+    <p>Mealsaid stores these in a database on your iPhone. They are not sent to our server, except as described under <a href="#parsing">logging a meal</a>, <a href="#ask-sage">Ask Sage</a> and <a href="#backup">Pro backup</a>.</p>
     <ul>
       <li><strong>Your meals:</strong> the foods, portions, meal type, date and time, and the nutrition Mealsaid worked out (calories, carbs, fiber, protein, fat, glycemic index and glycemic load).</li>
       <li><strong>Your profile:</strong> the goal you picked, and the sex, age, weight, height and activity level you entered to calculate your daily calorie target, plus that target and your units.</li>
@@ -100,7 +101,7 @@
     <p>Mealsaid doesn't keep the words you spoke or typed with your saved meal; it keeps the foods and numbers.</p>
 
     <h3>Your iPhone's own backup</h3>
-    <p>If you use Apple's iCloud Backup for your iPhone, it includes Mealsaid's meals, profile and preferences, like other app data. That copy is in your iCloud account, under Apple's privacy policy. We can't see it. You control it in your iPhone's iCloud settings.</p>
+    <p>If you use Apple's iCloud Backup for your iPhone, it includes Mealsaid's meals, profile and preferences, like other app data. That copy is in your iCloud account, under Apple's privacy policy. We can't see it. It's separate from <a href="#backup">Pro backup</a>, and you control it in your iPhone's iCloud settings.</p>
 
     <h3>Apple Health</h3>
     <p>If you connect Apple Health, Mealsaid writes each meal you log to it as five values: energy, total carbohydrates, fiber, protein and fat. When you edit or delete that meal in Mealsaid, Mealsaid updates or deletes it in Apple Health too. Mealsaid only writes to Apple Health; it doesn't read anything from it. You can turn this off in Mealsaid's Settings or in the Health app. Meals Mealsaid has already written stay in Apple Health until you delete them there, and Apple Health data is handled under Apple's privacy policy.</p>
@@ -112,13 +113,13 @@
     <p>When you log by voice, Mealsaid asks for microphone access. Your voice is turned into text by Apple's speech recognition on your iPhone. Mealsaid never saves your recordings and never sends audio to our server or to OpenAI. Only the resulting text is sent, as described in the next section. The same applies when you ask <a href="#ask-sage">Sage</a> a question by voice. You can type instead at any time, and logging works without voice access.</p>
 
     <h2 id="identity">Your anonymous install ID</h2>
-    <p>The first time Mealsaid runs, our server provider (Supabase) creates a random ID for that copy of the app. It isn't linked to your name, email address, phone number or Apple ID. Supabase records the IP address used when the ID signs in, as described under <a href="#ip-addresses">IP addresses</a>. The app keeps the ID in your iPhone's Keychain, so it can remain after you delete the app. To have it deleted from our server, <a href="#delete-data">email us</a>.</p>
+    <p>The first time Mealsaid runs, our server provider (Supabase) creates a random ID for that copy of the app. It isn't linked to your name, email address, phone number or Apple ID. Supabase records the IP address used when the ID signs in, as described under <a href="#ip-addresses">IP addresses</a>. The app keeps the ID in your iPhone's Keychain, so it can remain after you delete the app. “<a href="#delete-data">Delete my Mealsaid data</a>” in Settings deletes it from your iPhone and our server.</p>
     <p>We use it to:</p>
     <ul>
       <li>check that requests to our meal-reading service come from a copy of Mealsaid;</li>
       <li>apply fair-use limits, such as how many meals one install can send in a minute and in a day;</li>
       <li>group crash reports from the same install, so we can tell one recurring problem from many;</li>
-      <li>link a Mealsaid Pro purchase to the installs that use it, so that Pro features such as Ask Sage work.</li>
+      <li>link a Mealsaid Pro purchase, and a backup if you turn it on, to the installs that use them, so that Pro features work.</li>
     </ul>
 
     <h2 id="parsing">Logging a meal: what we send</h2>
@@ -138,12 +139,12 @@
       <li>in its request logs, with details such as the time and the address of the service called, each time the app contacts our server;</li>
       <li>in its sign-in logs, and in the sign-in record it keeps with your install ID.</li>
     </ul>
-    <p>Supabase keeps its request logs and sign-in logs for 7 days, the period set by our plan, and then deletes them automatically. Depending on a setting, a copy of the sign-in logs can also be kept in our database, until you ask us to delete it. The sign-in record is kept with your install ID, until you ask us to delete it.</p>
+    <p>Supabase keeps its request logs and sign-in logs for 7 days, the period set by our plan, and then deletes them automatically. Depending on a setting, a copy of the sign-in logs can also be kept in our database, until you ask us to delete it. The sign-in record is kept with your install ID, and is deleted with it.</p>
 
     <h2 id="purchases">Mealsaid Pro purchases</h2>
     <p>Mealsaid Pro is sold by Apple through the App Store. Apple handles payment; we never see your card details, name or Apple ID email.</p>
-    <p>The app checks your subscription with Apple on your iPhone. It also sends Apple's signed purchase record to our server, for example after a purchase, restore or renewal, and when Ask Sage needs to confirm that you have Pro.</p>
-    <p>Our server checks Apple's signature and keeps a record of the subscription: Apple's transaction ID for it, the permanent ID Apple gives your Apple ID for its use of Mealsaid, which plan, when it ends or renews, and whether it was refunded or is in a billing retry. That record is linked to your install ID. Apple also sends our server notices when a subscription renews, expires or is refunded, which update the same record. We keep the record until you ask us to delete it.</p>
+    <p>The app checks your subscription with Apple on your iPhone. It also sends Apple's signed purchase record to our server, for example after a purchase, restore or renewal, when Ask Sage needs to confirm that you have Pro, and to find, join or delete a backup. With it goes a device code from Apple that shows the record came from your device; we check that code and don't keep it.</p>
+    <p>Our server checks Apple's signature and keeps a record of the subscription: Apple's transaction ID for it, the permanent ID Apple gives your Apple ID for its use of Mealsaid, which plan, when it ends or renews, and whether it was refunded or is in a billing retry. That record is linked to your install ID and, if you turn on backup, to <a href="#backup">your backup</a>. Apple also sends our server notices when a subscription renews, expires or is refunded, which update the same record. We keep the record until you ask us to delete it.</p>
 
     <h2 id="crashes">Crash and error reports</h2>
     <p>The App Store version of Mealsaid sends crash and error reports to <strong>Sentry</strong>, a crash-reporting service, stored in its United States region. A report contains technical details of the problem (where in the app it happened and the steps the app took just before it), your device model, iOS version and app version, your install ID, and whether the app session ended normally.</p>
@@ -156,16 +157,28 @@
         <li>Your weight, age, sex, height, activity level and goal are never sent. Anything you type into a question is sent as you typed it.</li>
         <li>We don't store your questions, answers or meal summaries on our server, and we don't log them. The server keeps only content-free records, such as how long an answer took and what it cost.</li>
         <li>OpenAI receives no install ID or other identifier. It processes the request to write the answer and may keep it for up to 30 days to check for misuse, or longer only where the law requires it or to prevent harm, under its API data policy; it doesn't use it to train its models.</li>
-        <li>Your Ask Sage conversations are stored on your iPhone and are never synced by us. You can clear them in Settings.</li>
+        <li>Your Ask Sage conversations are stored on your iPhone and are never part of Pro backup or synced by us. You can clear them in Settings.</li>
         <li>The weekly insight on the Today screen is written the same way, from the last 7 days of your meals, with averages from the last 4 weeks. Its Sunday notification is scheduled on your iPhone and can be turned off in Settings.</li>
       </ul>
       <p>Sage describes and explains your log. It doesn't give medical advice, and for questions about health, eating or medication it points you to a professional.</p>
     </section>
 
     <section id="backup" aria-labelledby="backup-title">
-      <!-- Pro backup is not in this version. Its approved section ("Pro backup"), and the backup parts of the lede, the data map, the tables and "Your choices", are in this file at commit 35f00e8; put them back when backup ships. -->
-      <h2 id="backup-title">Backup (coming later)</h2>
-      <p>This version of Mealsaid doesn't back up your meals or profile to our server. We plan to add a backup to Mealsaid Pro in a later version, and we'll update this policy before it's available. Until then, your meals are kept on your iPhone, and in your own <a href="#on-iphone">iCloud Backup</a> if you use it.</p>
+      <h2 id="backup-title">Pro backup</h2>
+      <p>With Mealsaid Pro you can back up your meals and profile, so you can restore them on another iPhone and see them on each iPhone you use. There's no sign-in and no email: the backup belongs to the Apple ID that pays for Mealsaid Pro.</p>
+      <ul>
+        <li><strong>Off until you turn it on.</strong> After you buy Pro, Mealsaid asks whether to back up your meals. Nothing is uploaded until you tap “Turn on backup” or switch it on in Settings.</li>
+        <li><strong>What is backed up:</strong> your meals and their nutrition, and your whole profile: your weight, age, sex, height, activity level, goal, calorie target and units.</li>
+        <li><strong>What is never backed up:</strong> your Ask Sage conversations, the words you spoke or typed to log a meal, and your reminder, Apple Health and typing preferences.</li>
+        <li><strong>Where it is:</strong> on our server, hosted by Supabase. The backup isn't sent to OpenAI or Sentry.</li>
+        <li><strong>How it's tied to you:</strong> Apple gives each Apple ID a permanent ID for its use of Mealsaid, and your backup is stored under that ID and Apple's original transaction ID for your subscription. To join a backup, a device proves the Pro purchase to our server with Apple's signed purchase record, fetched on that device. We never learn your Apple ID email.</li>
+        <li><strong>Who can restore it:</strong> anyone using an iPhone signed in to the App Store with the Apple ID that bought Pro. If you share that Apple ID with someone, they can restore your meals and profile. Settings shows how many devices use the backup, but not which ones.</li>
+        <li><strong>Deleting one meal:</strong> the meal is also removed from your other devices that use the backup. Our server keeps its copy, marked as deleted, until the backup is deleted.</li>
+        <li><strong>Turning it off on one device:</strong> that device leaves the backup and keeps its meals. The backup stays for your other devices until you delete it, or until we delete it after Pro ends.</li>
+        <li><strong>When Pro ends:</strong> the backup pauses and nothing new is uploaded. We keep it for 30 days after Apple finally ends the subscription, and for at least 7 days after we learn that it ended, and then delete it. If a payment fails, nothing is deleted during Apple's grace period or while Apple retries the payment. If Apple refunds you, the 30 days start on the refund date. The app shows the deletion date once it's set. Before that date you can still restore the backup, and subscribing again keeps it. Meals on your devices are not affected.</li>
+        <li><strong>Delete backup:</strong> in Settings › Backup, at any time. We delete the backed-up meals and profile right away, for every device; meals on your devices stay. We keep only a small record that the backup was deleted, so another device doesn't upload it again.</li>
+      </ul>
+      <p>If you use Mealsaid without Pro, or with Pro and backup off, we don't receive your saved meals or profile, except the summary described under <a href="#ask-sage">Ask Sage</a>. We do receive the words you send when <a href="#parsing">logging a meal</a>.</p>
     </section>
 
     <h2 id="companies">Companies that process data</h2>
@@ -176,7 +189,7 @@
           <tr><th scope="col">Company</th><th scope="col">What for</th><th scope="col">What it receives</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">Supabase</th><td>Runs our server and database</td><td>Your install ID, your IP address (in its sign-in and request records), the words of each meal you log, your Ask Sage questions and meal summaries, request counters, subscription records</td></tr>
+          <tr><th scope="row">Supabase</th><td>Runs our server and database</td><td>Your install ID, your IP address (in its sign-in and request records), the words of each meal you log, your Ask Sage questions and meal summaries, request counters, subscription records; your backup (meals and whole profile) if you turn it on</td></tr>
           <tr><th scope="row">OpenAI</th><td>Reads meal descriptions; writes Ask Sage answers</td><td>The words of each meal; for Ask Sage, your question, conversation and meal summary. No identifier.</td></tr>
           <tr><th scope="row">Sentry</th><td>Crash and error reports</td><td>Technical error details, device model, iOS and app version, your install ID</td></tr>
           <tr><th scope="row">Apple</th><td>App Store payments; Apple Health; speech recognition on your iPhone</td><td>Your purchase (Apple handles it directly); the meals you allow Mealsaid to write to Apple Health</td></tr>
@@ -195,12 +208,13 @@
         </thead>
         <tbody>
           <tr><th scope="row">Meals, profile and preferences on your iPhone</th><td>Until you delete them or delete the app; a copy in your own iCloud Backup is kept under your iCloud settings</td></tr>
-          <tr><th scope="row">Install ID</th><td>On your iPhone, in the Keychain; on our server, until you ask us to delete it</td></tr>
+          <tr><th scope="row">Install ID</th><td>On your iPhone, in the Keychain; on our server, until you use “Delete my Mealsaid data” or ask us to delete it</td></tr>
           <tr><th scope="row">The words of each meal, on our server</th><td>Not kept: used to read the meal, and not written to our logs or database</td></tr>
           <tr><th scope="row">Request counters (install ID, hashed IP address)</th><td>30 days</td></tr>
           <tr><th scope="row">IP addresses in Supabase's request and sign-in logs</th><td>7 days; any copy of the sign-in logs in our database, until you ask us to delete it</td></tr>
           <tr><th scope="row">IP address in the sign-in record</th><td>Until the install ID is deleted</td></tr>
           <tr><th scope="row">Subscription record</th><td>Until you ask us to delete it</td></tr>
+          <tr><th scope="row">Pro backup (meals and profile)</th><td>Until you delete it, or 30 days after Apple finally ends your subscription (at least 7 days after we learn that it ended)</td></tr>
           <tr><th scope="row">Crash and error reports</th><td>Up to 90 days</td></tr>
           <tr><th scope="row">Ask Sage questions and answers</th><td>Not stored on our server; on your iPhone until you clear them or delete the app</td></tr>
         </tbody>
@@ -213,26 +227,28 @@
       <li>No advertising, and no tracking across other companies' apps or websites.</li>
       <li>No analytics tools that record how you use the app.</li>
       <li>We don't sell your data.</li>
-      <li>We don't send your weight, age, sex, height or activity level anywhere.</li>
+      <li>We don't send your weight, age, sex, height or activity level anywhere, except inside your own Pro backup if you turn it on.</li>
     </ul>
 
     <h2 id="choices">Your choices and deleting data</h2>
     <ul>
-      <li><strong>Meals:</strong> delete any meal in the app. Deleting the app deletes your meals, profile and preferences from that iPhone, but not data on our server or a copy in your own iCloud Backup.</li>
+      <li><strong>Meals:</strong> delete any meal in the app. Deleting the app deletes your meals, profile and preferences from that iPhone, but not data on our server, including a Pro backup, or a copy in your own iCloud Backup.</li>
+      <li><strong>Backup:</strong> turn it off for one device, or delete it for all of them, in Settings › Backup.</li>
       <li><strong>Apple Health:</strong> turn off Apple Health in Mealsaid's Settings or in the Health app, and delete Mealsaid's entries in the Health app.</li>
       <li><strong>Microphone:</strong> turn it off in iOS Settings; you can still type.</li>
       <li><strong>Ask Sage:</strong> clear your conversations in Settings, or turn off sending questions and meals to OpenAI there.</li>
-      <li><strong>Data on our server:</strong> email <a href="mailto:support@mealsaid.com">support@mealsaid.com</a> to ask what we hold or to have it deleted, as described below. Because Mealsaid has no accounts, we may need help from you to find the data that belongs to your install.</li>
+      <li><strong>Data on our server:</strong> use “Delete my Mealsaid data”, described below, or email <a href="mailto:support@mealsaid.com">support@mealsaid.com</a> to ask what we hold or to have it deleted. Because Mealsaid has no accounts, we may need help from you to find the data that belongs to your install.</li>
     </ul>
     <section id="delete-data" aria-labelledby="delete-data-title">
-      <!-- The in-app "Delete my Mealsaid data" button is not in this version. Its approved section is in this file at commit 35f00e8; put it back here when the button ships. -->
-      <h3 id="delete-data-title">Deleting your data</h3>
-      <p>To have the data on our server deleted, email <a href="mailto:support@mealsaid.com">support@mealsaid.com</a>. A “Delete my Mealsaid data” button in Settings is coming in a later version.</p>
+      <h3 id="delete-data-title">Delete my Mealsaid data</h3>
+      <p>Everyone, free or Pro, can use “Delete my Mealsaid data” in Settings › Privacy. It needs an internet connection and can't be undone.</p>
       <ul>
-        <li><strong>On our server,</strong> we delete your install ID, its sign-in record, its request counters, any copy of its sign-in logs in our database and, if you bought Pro, the subscription record.</li>
-        <li><strong>On your iPhone,</strong> deleting the app erases your meals, profile, settings and Ask Sage conversations. Meals already written to Apple Health stay there.</li>
-        <li><strong>What remains:</strong> any crash reports already sent, the counters for your scrambled IP address and IP addresses in Supabase's own logs. Each is kept for the time shown in <a href="#retention">the table above</a>. A copy in your own iCloud Backup also stays until you delete it in your iCloud settings.</li>
+        <li><strong>On that device,</strong> it erases your meals, profile, settings and Ask Sage conversations, and Mealsaid starts again like a new install. Meals that aren't in a backup are lost. Meals already written to Apple Health stay there.</li>
+        <li><strong>On our server,</strong> it deletes that device's install ID, its sign-in record and its request counters, and removes the device from any backup.</li>
+        <li><strong>Your backup</strong> is deleted, for every device, only if you choose “Also delete my backup”. Otherwise it stays, and you can restore it later, until it's deleted as described under <a href="#backup">Pro backup</a>.</li>
+        <li><strong>What remains:</strong> any crash reports already sent, the counters for your scrambled IP address, IP addresses in Supabase's own logs, any copy of the sign-in logs in our database and, if you bought Pro, the subscription record, no longer linked to that install ID. Each is kept for the time shown in <a href="#retention">the table above</a>. A copy in your own iCloud Backup also stays until you delete it in your iCloud settings.</li>
       </ul>
+      <p>If you can't use the button, or want the subscription record or any copy of the sign-in logs in our database deleted too, email <a href="mailto:support@mealsaid.com">support@mealsaid.com</a>.</p>
       <p>Deleting your data doesn't cancel Mealsaid Pro. <a href="support.html#cancel">Cancel it with Apple</a> as well.</p>
     </section>
     <p>Depending on where you live, you may have the right to access, correct, delete or move your personal data, or to object to how it's used. Email us to use these rights. You can also complain to your local data protection authority.</p>
